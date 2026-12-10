@@ -1,0 +1,9 @@
+.venv
+.git
+.kagglehub
+data
+dbt_project
+tests
+__pycache__
+.pytest_cache
+

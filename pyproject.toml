@@ -1,0 +1,10 @@
+[project]
+name = "olist-growth-ops"
+version = "1.0.0"
+description = "A decision-focused e-commerce growth, fulfillment and category analytics project."
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+

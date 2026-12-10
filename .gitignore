@@ -1,0 +1,12 @@
+.venv/
+.kagglehub/
+__pycache__/
+.pytest_cache/
+*.pyc
+dbt_project/target/
+dbt_project/logs/
+dbt_project/.user.yml
+data/
+.env
+.DS_Store
+

@@ -1,0 +1,6 @@
+-r requirements.txt
+dbt-core==1.10.20
+dbt-duckdb==1.10.0
+kagglehub==1.0.3
+pytest==9.2.0
+
